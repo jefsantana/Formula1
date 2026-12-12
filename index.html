@@ -5,31 +5,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portal completo sobre Fórmula 1 - Equipes, pilotos, carros e notícias da temporada 2025">
+    <meta name="author" content="Jeferson Santana">
+    <meta name="theme-color" content="#0A0A0F">
+    <link rel="canonical" href="https://jefsantana.github.io/Formula1/">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+
+    <!-- Prévia ao compartilhar o link -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="F1 Racing | Portal da Fórmula 1">
+    <meta property="og:description" content="Equipes, carros, pilotos e notícias da temporada 2025 da Fórmula 1.">
+    <meta property="og:url" content="https://jefsantana.github.io/Formula1/">
+    <meta property="og:image" content="https://jefsantana.github.io/Formula1/docs/preview.webp">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preload" as="image" href="./assets/img4.jpg" fetchpriority="high">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
     <title>F1 Racing | Portal Oficial da Fórmula 1</title>
 </head>
 
 <body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <div class="logo-container">
-                <img src="./assets/logo.png" alt="Logo F1" class="logo">
+                <img src="./assets/logo.png" alt="F1 Racing" class="logo" width="800" height="200">
             </div>
             
-            <button class="mobile-menu-toggle" aria-label="Menu">
+            <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
             
-            <ul class="nav-links">
-                <li><a href="#home" class="nav-link active">Home</a></li>
+            <ul class="nav-links" id="menu-principal">
+                <li><a href="#home" class="nav-link active" aria-current="true">Home</a></li>
                 <li><a href="#carros" class="nav-link">Carros</a></li>
                 <li><a href="#equipes" class="nav-link">Equipes</a></li>
                 <li><a href="#pilotos" class="nav-link">Pilotos</a></li>
@@ -37,23 +55,24 @@
             </ul>
 
             <div class="social-icons">
-                <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
-                    <i class="fab fa-facebook-f"></i>
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fab fa-facebook-f" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
-                    <i class="fab fa-twitter"></i>
+                <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                    <i class="fab fa-twitter" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
-                    <i class="fab fa-instagram"></i>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
                 </a>
             </div>
         </div>
     </nav>
 
+    <main id="conteudo">
     <!-- Hero Section -->
     <section class="hero-section" id="home">
         <div class="hero-overlay"></div>
-        <img src="./assets/img4.jpg" alt="Fórmula 1" class="hero-image">
+        <img src="./assets/img4.jpg" alt="Carro da Ferrari acelerando na pista molhada" class="hero-image" fetchpriority="high" decoding="async">
         
         <div class="hero-content">
             <div class="hero-badge">Temporada 2025</div>
@@ -62,7 +81,7 @@
             <div class="hero-buttons">
                 <a href="#equipes" class="btn btn-primary">
                     Explorar Equipes
-                    <i class="fas fa-arrow-right"></i>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
                 <a href="#carros" class="btn btn-secondary">
                     Ver Carros
@@ -87,7 +106,7 @@
         
         <div class="scroll-indicator">
             <span>Rolar para baixo</span>
-            <i class="fas fa-chevron-down"></i>
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
     </section>
 
@@ -103,7 +122,7 @@
             <!-- McLaren -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carromaclaren1.png" alt="McLaren F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carromaclaren1.webp" alt="McLaren F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge mclaren">McLaren</span>
                     </div>
@@ -115,11 +134,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-trophy"></i>
+                            <i class="fas fa-trophy" aria-hidden="true"></i>
                             <span>9 Títulos</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-flag-checkered"></i>
+                            <i class="fas fa-flag-checkered" aria-hidden="true"></i>
                             <span>183 Vitórias</span>
                         </div>
                     </div>
@@ -129,7 +148,7 @@
             <!-- Mercedes -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carromercedes1.png" alt="Mercedes F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carromercedes1.webp" alt="Mercedes F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge mercedes">Mercedes</span>
                     </div>
@@ -141,11 +160,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-trophy"></i>
+                            <i class="fas fa-trophy" aria-hidden="true"></i>
                             <span>8 Títulos</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-flag-checkered"></i>
+                            <i class="fas fa-flag-checkered" aria-hidden="true"></i>
                             <span>125 Vitórias</span>
                         </div>
                     </div>
@@ -155,7 +174,7 @@
             <!-- Red Bull -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carroredbull1.jpg" alt="Red Bull F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/carroredbull1.jpg" alt="Red Bull F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge redbull">Red Bull</span>
                     </div>
@@ -167,11 +186,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-trophy"></i>
+                            <i class="fas fa-trophy" aria-hidden="true"></i>
                             <span>6 Títulos</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-flag-checkered"></i>
+                            <i class="fas fa-flag-checkered" aria-hidden="true"></i>
                             <span>121 Vitórias</span>
                         </div>
                     </div>
@@ -181,7 +200,7 @@
             <!-- Ferrari -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carroferrrari1.png" alt="Ferrari F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carroferrrari1.webp" alt="Ferrari F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge ferrari">Ferrari</span>
                     </div>
@@ -193,11 +212,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-trophy"></i>
+                            <i class="fas fa-trophy" aria-hidden="true"></i>
                             <span>16 Títulos</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-flag-checkered"></i>
+                            <i class="fas fa-flag-checkered" aria-hidden="true"></i>
                             <span>243 Vitórias</span>
                         </div>
                     </div>
@@ -207,7 +226,7 @@
             <!-- Williams -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carrowillians1.png" alt="Williams F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carrowillians1.webp" alt="Williams F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge williams">Williams</span>
                     </div>
@@ -219,11 +238,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-trophy"></i>
+                            <i class="fas fa-trophy" aria-hidden="true"></i>
                             <span>9 Títulos</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-flag-checkered"></i>
+                            <i class="fas fa-flag-checkered" aria-hidden="true"></i>
                             <span>114 Vitórias</span>
                         </div>
                     </div>
@@ -233,7 +252,7 @@
             <!-- Racing Bulls -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carroRacing Bulls1.png" alt="Racing Bulls F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carroracing-bulls1.webp" alt="Racing Bulls F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge rb">Racing Bulls</span>
                     </div>
@@ -245,11 +264,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-trophy"></i>
+                            <i class="fas fa-trophy" aria-hidden="true"></i>
                             <span>1 Vitória</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-users"></i>
+                            <i class="fas fa-users" aria-hidden="true"></i>
                             <span>Academia</span>
                         </div>
                     </div>
@@ -259,7 +278,7 @@
             <!-- Aston Martin -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carroAston Martin1.png" alt="Aston Martin F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carroaston-martin1.webp" alt="Aston Martin F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge aston">Aston Martin</span>
                     </div>
@@ -271,11 +290,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-chart-line"></i>
+                            <i class="fas fa-chart-line" aria-hidden="true"></i>
                             <span>Em Ascensão</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star" aria-hidden="true"></i>
                             <span>8 Pódios</span>
                         </div>
                     </div>
@@ -285,7 +304,7 @@
             <!-- Haas -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carrohaascarright1.png" alt="Haas F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carrohaascarright1.webp" alt="Haas F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge haas">Haas</span>
                     </div>
@@ -297,11 +316,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-flag-usa"></i>
+                            <i class="fas fa-flag-usa" aria-hidden="true"></i>
                             <span>USA Team</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-calendar"></i>
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
                             <span>Desde 2016</span>
                         </div>
                     </div>
@@ -311,7 +330,7 @@
             <!-- Sauber -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carrosaubercarright1.png" alt="Sauber F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carrosaubercarright1.webp" alt="Sauber F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge sauber">Sauber</span>
                     </div>
@@ -323,11 +342,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-graduation-cap"></i>
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
                             <span>Academia</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-forward"></i>
+                            <i class="fas fa-forward" aria-hidden="true"></i>
                             <span>Audi 2026</span>
                         </div>
                     </div>
@@ -337,7 +356,7 @@
             <!-- Alpine -->
             <article class="carro-card">
                 <div class="carro-image-wrapper">
-                    <img src="./assets/carro5alpinecarright1.png" alt="Alpine F1" class="carro-image">
+                    <img loading="lazy" decoding="async" src="./assets/otimizadas/carro5alpinecarright1.webp" alt="Alpine F1" class="carro-image">
                     <div class="carro-overlay">
                         <span class="team-badge alpine">Alpine</span>
                     </div>
@@ -349,11 +368,11 @@
                     </p>
                     <div class="carro-stats">
                         <div class="stat">
-                            <i class="fas fa-flag"></i>
+                            <i class="fas fa-flag" aria-hidden="true"></i>
                             <span>França</span>
                         </div>
                         <div class="stat">
-                            <i class="fas fa-medal"></i>
+                            <i class="fas fa-medal" aria-hidden="true"></i>
                             <span>1 Vitória</span>
                         </div>
                     </div>
@@ -373,104 +392,104 @@
         <div class="equipes-grid">
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/alpine-logo-2.jpg" alt="Alpine Logo" class="equipe-logo">
-                    <img src="./assets/frança.svg" alt="França" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/alpine-logo-2.jpg" alt="Alpine Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/frança.svg" alt="França" class="equipe-flag">
                 </div>
-                <img src="./assets/carro5alpinecarright1.png" alt="Alpine A525" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carro5alpinecarright1.webp" alt="Alpine A525" class="equipe-car">
                 <h3>Alpine-Renault A525</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> França</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> França</p>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-aston-martin.jpg.webp" alt="Aston Martin Logo" class="equipe-logo">
-                    <img src="./assets/ReinoUnido.svg" alt="Reino Unido" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-aston-martin.jpg.webp" alt="Aston Martin Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/ReinoUnido.svg" alt="Reino Unido" class="equipe-flag">
                 </div>
-                <img src="./assets/carroAston Martin1.png" alt="Aston Martin" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carroaston-martin1.webp" alt="Aston Martin" class="equipe-car">
                 <h3>Aston Martin Aramco</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Reino Unido</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Reino Unido</p>
             </div>
 
             <div class="equipe-card featured">
                 <div class="equipe-header">
-                    <img src="./assets/logo-ferrari.jpg" alt="Ferrari Logo" class="equipe-logo">
-                    <img src="./assets/italia.svg" alt="Itália" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-ferrari.jpg" alt="Ferrari Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/italia.svg" alt="Itália" class="equipe-flag">
                 </div>
-                <img src="./assets/carroferrrari1.png" alt="Ferrari SF-25" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carroferrrari1.webp" alt="Ferrari SF-25" class="equipe-car">
                 <h3>Ferrari SF-25</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Itália</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Itália</p>
                 <span class="featured-badge">Mais Títulos</span>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-haas.webp" alt="Haas Logo" class="equipe-logo">
-                    <img src="./assets/estados-unidos.svg" alt="EUA" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-haas.webp" alt="Haas Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/estados-unidos.svg" alt="EUA" class="equipe-flag">
                 </div>
-                <img src="./assets/carrohaascarright1.png" alt="Haas VF25" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carrohaascarright1.webp" alt="Haas VF25" class="equipe-car">
                 <h3>Haas-Ferrari VF25</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Estados Unidos</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Estados Unidos</p>
             </div>
 
             <div class="equipe-card featured">
                 <div class="equipe-header">
-                    <img src="./assets/logo-mclaren.jpg" alt="McLaren Logo" class="equipe-logo">
-                    <img src="./assets/ReinoUnido.svg" alt="Reino Unido" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-mclaren.jpg" alt="McLaren Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/ReinoUnido.svg" alt="Reino Unido" class="equipe-flag">
                 </div>
-                <img src="./assets/carromaclaren1.png" alt="McLaren MCL39" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carromaclaren1.webp" alt="McLaren MCL39" class="equipe-car">
                 <h3>McLaren-Mercedes MCL39</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Reino Unido</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Reino Unido</p>
                 <span class="featured-badge">Campeão 2025</span>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-mercedes.webp" alt="Mercedes Logo" class="equipe-logo">
-                    <img src="./assets/alemanha.svg" alt="Alemanha" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-mercedes.webp" alt="Mercedes Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/alemanha.svg" alt="Alemanha" class="equipe-flag">
                 </div>
-                <img src="./assets/carromercedes1.png" alt="Mercedes W16" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carromercedes1.webp" alt="Mercedes W16" class="equipe-car">
                 <h3>Mercedes-AMG F1 W16</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Alemanha</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Alemanha</p>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-redbull.jpg" alt="Red Bull Logo" class="equipe-logo">
-                    <img src="./assets/australia.svg" alt="Áustria" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-redbull.jpg" alt="Red Bull Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/australia.svg" alt="Áustria" class="equipe-flag">
                 </div>
-                <img src="./assets/carroredbull1.jpg" alt="Red Bull RB21" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/carroredbull1.jpg" alt="Red Bull RB21" class="equipe-car">
                 <h3>Red Bull Racing RB21</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Áustria</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Áustria</p>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-williams.jpg" alt="Williams Logo" class="equipe-logo">
-                    <img src="./assets/ReinoUnido.svg" alt="Reino Unido" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-williams.jpg" alt="Williams Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/ReinoUnido.svg" alt="Reino Unido" class="equipe-flag">
                 </div>
-                <img src="./assets/carrowillians1.png" alt="Williams FW47" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carrowillians1.webp" alt="Williams FW47" class="equipe-car">
                 <h3>Williams-Mercedes FW47</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Reino Unido</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Reino Unido</p>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-stakef1team-1.jpg" alt="Sauber Logo" class="equipe-logo">
-                    <img src="./assets/bandeira-suiça.svg" alt="Suíça" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-stakef1team-1.jpg" alt="Sauber Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/bandeira-suiça.svg" alt="Suíça" class="equipe-flag">
                 </div>
-                <img src="./assets/carrosaubercarright1.png" alt="Sauber C44" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carrosaubercarright1.webp" alt="Sauber C44" class="equipe-car">
                 <h3>Stake F1 Sauber C44</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Suíça</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Suíça</p>
             </div>
 
             <div class="equipe-card">
                 <div class="equipe-header">
-                    <img src="./assets/logo-rb.jpg" alt="RB Logo" class="equipe-logo">
-                    <img src="./assets/italia.svg" alt="Itália" class="equipe-flag">
+                    <img loading="lazy" decoding="async" src="./assets/logo-rb.jpg" alt="RB Logo" class="equipe-logo">
+                    <img loading="lazy" decoding="async" src="./assets/italia.svg" alt="Itália" class="equipe-flag">
                 </div>
-                <img src="./assets/carroRacing Bulls1.png" alt="RB VCARB 01" class="equipe-car">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/carroracing-bulls1.webp" alt="RB VCARB 01" class="equipe-car">
                 <h3>Racing Bulls VCARB 01</h3>
-                <p class="equipe-country"><i class="fas fa-map-marker-alt"></i> Itália</p>
+                <p class="equipe-country"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Itália</p>
             </div>
         </div>
     </section>
@@ -484,7 +503,7 @@
         </div>
 
         <div class="pilotos-hero">
-            <img src="./assets/pilotos.jpg" alt="Pilotos F1 2025" class="pilotos-image">
+            <img loading="lazy" decoding="async" src="./assets/pilotos.jpg" alt="Pilotos F1 2025" class="pilotos-image">
             <div class="pilotos-overlay">
                 <h3>20 Pilotos | 10 Equipes | 1 Campeão</h3>
             </div>
@@ -622,64 +641,66 @@
         </div>
 
         <div class="noticias-grid">
-            <a href="https://motorsport.uol.com.br/f1/news/" target="_blank" class="noticia-card">
-                <img src="./assets/UOL_logo_old.png" alt="Motorsport UOL">
+            <a href="https://motorsport.uol.com.br/f1/news/" target="_blank" rel="noopener noreferrer" class="noticia-card">
+                <img loading="lazy" decoding="async" src="./assets/UOL_logo_old.png" alt="Motorsport UOL">
                 <div class="noticia-info">
                     <h3>Motorsport</h3>
                     <p>Cobertura completa e análises profundas</p>
-                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right"></i></span>
+                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </div>
             </a>
 
-            <a href="https://www.espn.com.br/f1/" target="_blank" class="noticia-card">
-                <img src="./assets/logo-espn.png" alt="ESPN">
+            <a href="https://www.espn.com.br/f1/" target="_blank" rel="noopener noreferrer" class="noticia-card">
+                <img loading="lazy" decoding="async" src="./assets/logo-espn.png" alt="ESPN">
                 <div class="noticia-info">
                     <h3>ESPN</h3>
                     <p>Notícias em tempo real</p>
-                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right"></i></span>
+                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </div>
             </a>
 
-            <a href="https://ge.globo.com/motor/formula-1/" target="_blank" class="noticia-card">
-                <img src="./assets/globo-esporte.png" alt="Globo Esporte">
+            <a href="https://ge.globo.com/motor/formula-1/" target="_blank" rel="noopener noreferrer" class="noticia-card">
+                <img loading="lazy" decoding="async" src="./assets/otimizadas/globo-esporte.webp" alt="Globo Esporte">
                 <div class="noticia-info">
                     <h3>Globo Esporte</h3>
                     <p>Transmissão oficial no Brasil</p>
-                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right"></i></span>
+                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </div>
             </a>
 
-            <a href="https://www.grandepremio.com.br/f1/" target="_blank" class="noticia-card">
-                <img src="./assets/grande-premio.png" alt="Grande Prêmio">
+            <a href="https://www.grandepremio.com.br/f1/" target="_blank" rel="noopener noreferrer" class="noticia-card">
+                <img loading="lazy" decoding="async" src="./assets/grande-premio.png" alt="Grande Prêmio">
                 <div class="noticia-info">
                     <h3>Grande Prêmio</h3>
                     <p>Portal especializado em F1</p>
-                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right"></i></span>
+                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </div>
             </a>
 
-            <a href="https://www.autoracing.com.br/" target="_blank" class="noticia-card">
-                <img src="./assets/autoracing.jpg" alt="Auto Racing">
+            <a href="https://www.autoracing.com.br/" target="_blank" rel="noopener noreferrer" class="noticia-card">
+                <img loading="lazy" decoding="async" src="./assets/autoracing.jpg" alt="Auto Racing">
                 <div class="noticia-info">
                     <h3>Auto Racing</h3>
                     <p>Automobilismo brasileiro</p>
-                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right"></i></span>
+                    <span class="noticia-link">Acessar <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                 </div>
             </a>
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-section">
-                <img src="./assets/logo.png" alt="F1 Logo" class="footer-logo">
+                <img loading="lazy" decoding="async" src="./assets/logo.png" alt="F1 Logo" class="footer-logo">
                 <p>Seu portal completo sobre Fórmula 1</p>
                 <div class="footer-social">
-                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
-                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
-                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
                 </div>
             </div>
 
@@ -708,14 +729,15 @@
                 <h4>Newsletter</h4>
                 <p>Receba as últimas notícias da F1</p>
                 <form class="newsletter-form">
-                    <input type="email" placeholder="Seu e-mail" required>
-                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    <label for="newsletter-email" class="sr-only">Seu e-mail</label>
+                    <input type="email" id="newsletter-email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
+                    <button type="submit" aria-label="Assinar newsletter"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
                 </form>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025 Fórmula 1 Racing. Desenvolvido por <a href="https://www.linkedin.com/in/jeferson-santana-machado/">Jeferson Santana.</a></p>
+            <p>&copy; 2025 Fórmula 1 Racing. Desenvolvido por <a href="https://www.linkedin.com/in/jeferson-santana-machado/" target="_blank" rel="noopener noreferrer">Jeferson Santana.</a></p>
             <div class="footer-links">
                 <a href="#">Termos de Uso</a>
                 <a href="#">Política de Privacidade</a>
@@ -724,6 +746,7 @@
         </div>
     </footer>
 
+    <script src="script.js" defer></script>
 </body>
 
 </html>

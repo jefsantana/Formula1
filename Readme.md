@@ -8,6 +8,7 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=flat-square&logo=googlefonts&logoColor=white)
 ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
@@ -26,7 +27,7 @@
 
 O **Fórmula 1 Racing** é um site de página única sobre a temporada 2025. Ele apresenta as 10 equipes do grid, os carros de cada uma, os 20 pilotos com seus números e atalhos para os principais portais de notícias de F1 no Brasil.
 
-Foi feito só com **HTML5 e CSS3**, sem framework, com visual escuro, detalhes em vermelho e layout que se adapta do computador ao celular.
+Foi feito com **HTML5, CSS3 e um pouco de JavaScript**, sem framework, com visual escuro, detalhes em vermelho e layout que se adapta do computador ao celular.
 
 ## 🖼️ Conheça as seções
 
@@ -73,7 +74,7 @@ Foi feito só com **HTML5 e CSS3**, sem framework, com visual escuro, detalhes e
 | 🎨 | **Cores por equipe** | Cada dupla de pilotos tem a faixa na cor da sua equipe |
 | 📰 | **Portais de notícias** | Cards que abrem o portal em uma nova aba |
 | 📱 | **Responsivo** | Grades que viram uma coluna no celular, com pontos de quebra em 1024, 768 e 480 px |
-| 🎬 | **Animações em CSS** | Entrada suave do texto inicial, seta de rolagem e efeitos ao passar o mouse |
+| 🎬 | **Animações** | Entrada suave do texto inicial, cards que aparecem ao rolar a página e efeitos ao passar o mouse |
 
 ## 🛠️ Tecnologias
 
@@ -81,6 +82,8 @@ Foi feito só com **HTML5 e CSS3**, sem framework, com visual escuro, detalhes e
 - **CSS3** com variáveis, Grid, Flexbox, `backdrop-filter`, animações e media queries
 - **Google Fonts**: Playfair Display nos títulos e Inter no texto
 - **Font Awesome 6** nos ícones
+- **JavaScript** puro para o menu do celular, o link ativo no menu e as animações ao rolar
+- **WebP** nas imagens dos carros, para o site abrir mais rápido
 - **GitHub Pages** para publicar o site
 
 ## 📁 Estrutura
@@ -89,7 +92,9 @@ Foi feito só com **HTML5 e CSS3**, sem framework, com visual escuro, detalhes e
 Formula1/
 ├── index.html     # Página com todas as seções
 ├── styles.css     # Estilos, variáveis de cor e responsividade
+├── script.js      # Menu do celular, link ativo e animações ao rolar
 ├── assets/        # Logos, carros, bandeiras, fotos e logos dos portais
+│   └── otimizadas/  # Versões leves (WebP) das imagens dos carros
 ├── docs/          # Imagens deste README
 └── Readme.md
 ```
@@ -122,10 +127,10 @@ Para mudar as cores, edite as variáveis no `:root` do `styles.css`.
 
 ## 🗺️ Próximos passos
 
-- [ ] Fazer o botão de menu abrir os links no celular (hoje ele ainda não tem o script)
+- [x] Fazer o botão de menu abrir os links no celular
 - [ ] Ligar os links de Calendário, Resultados, Classificação e Estatísticas
 - [ ] Fazer o campo de newsletter enviar o e-mail
-- [ ] Deixar as fotos da pasta `assets` mais leves para o site abrir mais rápido
+- [x] Deixar as fotos da pasta `assets` mais leves para o site abrir mais rápido
 
 ## 📸 Créditos das imagens
 
