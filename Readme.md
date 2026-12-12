@@ -1,83 +1,145 @@
+<div align="center">
+
 # 🏎️ Fórmula 1 Racing
 
-Portal moderno e responsivo sobre a Fórmula 1, desenvolvido com **HTML5** e **CSS3**, focado em performance, design e boa experiência do usuário.
+**Portal da temporada 2025 da Fórmula 1: equipes, carros, pilotos e notícias em uma página só.**
 
-## 📋 Sobre o Projeto
+[![Ver o site](https://img.shields.io/badge/ver%20o%20site-no%20ar-E10600?style=for-the-badge&logo=githubpages&logoColor=white)](https://jefsantana.github.io/Formula1/)
 
-O **Fórmula 1 Racing** é um site informativo sobre a temporada **2025 da Fórmula 1**, reunindo informações sobre **equipes**, **pilotos**, **carros** e **notícias atualizadas** do automobilismo mundial.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=flat-square&logo=googlefonts&logoColor=white)
+![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
-O projeto foi desenvolvido com fins **educacionais** e como parte do **portfólio**, aplicando boas práticas de estruturação, responsividade e design.
+<br>
 
-## 🚀 Tecnologias Utilizadas
+<a href="https://jefsantana.github.io/Formula1/">
+  <img src="docs/preview.webp" alt="Página inicial do Fórmula 1 Racing no computador e no celular" width="100%">
+</a>
 
-- **HTML5** – Estrutura semântica
-- **CSS3** – Estilização e animações
-- **Google Fonts**
-  - Playfair Display
-  - Inter
-
-## 📂 Estrutura de Arquivos
-
-```text
-projeto/
-│
-├── index.html          # Página principal
-├── styles.css          # Estilos globais
-│
-└── assets/             # Imagens e recursos
-    ├── logo.png
-    ├── img4.jpg
-    ├── pilotos.jpg
-    └── ...
-````
-
-## ✨ Funcionalidades
-
-* Layout **totalmente responsivo**
-* Navegação suave entre seções
-* Menu mobile funcional
-* Animações e transições em CSS
-* Efeitos visuais ao passar o mouse (hover)
-* Grid dinâmico de equipes e pilotos
-* Links externos para portais de notícias da F1
-
-## 📱 Seções do Site
-
-* **Home** – Apresentação com imagem hero
-* **Carros** – Informações sobre os carros das equipes
-* **Equipes** – Grid com todas as equipes da temporada 2025
-* **Pilotos** – Lista completa de pilotos por equipe
-* **Notícias** – Acesso rápido aos principais portais de Fórmula 1
-
-## 🎨 Paleta de Cores
-
-* 🔴 Vermelho Principal: `#E10600`
-* ⚫ Fundo Escuro: `#0A0A0F`
-* ⚙️ Cinza Secundário: `#15151E`
-
-## 📝 Customização
-
-As cores do projeto podem ser facilmente alteradas através das variáveis CSS no arquivo `styles.css`:
-
-```css
-:root {
-    --primary: #E10600;
-    --dark: #0A0A0F;
-    --secondary: #15151E;
-}
-```
-
-## 🌐 Projeto Publicado
-
-🔗 **Acesse o site:**
-[https://jefsantana.github.io/Formula1/](https://jefsantana.github.io/Formula1/)
-
-## 👨‍💻 Autor
-
-Desenvolvido por **Jeferson Santana**
-Projeto criado para fins educacionais e portfólio.
+</div>
 
 ---
 
-⚡ *Desenvolvido com paixão por Fórmula 1 e tecnologia.*
+## 📋 Sobre o projeto
 
+O **Fórmula 1 Racing** é um site de página única sobre a temporada 2025. Ele apresenta as 10 equipes do grid, os carros de cada uma, os 20 pilotos com seus números e atalhos para os principais portais de notícias de F1 no Brasil.
+
+Foi feito só com **HTML5 e CSS3**, sem framework, com visual escuro, detalhes em vermelho e layout que se adapta do computador ao celular.
+
+## 🖼️ Conheça as seções
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/secoes/home.webp" alt="Seção inicial com foto da Ferrari na chuva"><br>
+      <b>Início</b><br><sub>Temporada 2025, botões de atalho e os números do campeonato</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/secoes/carros.webp" alt="Cards das equipes com os carros"><br>
+      <b>Carros e tecnologia</b><br><sub>Um card por equipe com história, títulos e vitórias</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/secoes/equipes.webp" alt="Grid das equipes com logos e bandeiras"><br>
+      <b>Equipes da temporada</b><br><sub>Logo, bandeira, carro e país de cada construtor</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/secoes/pilotos.webp" alt="Foto dos pilotos e cards com as duplas"><br>
+      <b>Pilotos 2025</b><br><sub>Foto do grid e as duplas de cada equipe com seus números</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/secoes/noticias.webp" alt="Cards dos portais de notícias"><br>
+      <b>Últimas notícias</b><br><sub>Atalhos para Motorsport, ESPN, Globo Esporte, Grande Prêmio e Auto Racing</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/secoes/rodape.webp" alt="Rodapé com navegação, recursos e newsletter"><br>
+      <b>Rodapé</b><br><sub>Navegação, recursos, redes sociais e campo de newsletter</sub>
+    </td>
+  </tr>
+</table>
+
+## ✨ Funcionalidades
+
+| | Recurso | Como funciona |
+|---|---|---|
+| 🧭 | **Menu fixo** | A barra do topo acompanha a rolagem, com efeito de vidro desfocado |
+| 🔗 | **Navegação suave** | Os links do menu levam à seção com rolagem suave |
+| 🏁 | **Cards das equipes** | Carro, cor da equipe, títulos e vitórias em cada card |
+| 🎨 | **Cores por equipe** | Cada dupla de pilotos tem a faixa na cor da sua equipe |
+| 📰 | **Portais de notícias** | Cards que abrem o portal em uma nova aba |
+| 📱 | **Responsivo** | Grades que viram uma coluna no celular, com pontos de quebra em 1024, 768 e 480 px |
+| 🎬 | **Animações em CSS** | Entrada suave do texto inicial, seta de rolagem e efeitos ao passar o mouse |
+
+## 🛠️ Tecnologias
+
+- **HTML5** com estrutura semântica (`nav`, `section`, `article`, `footer`)
+- **CSS3** com variáveis, Grid, Flexbox, `backdrop-filter`, animações e media queries
+- **Google Fonts**: Playfair Display nos títulos e Inter no texto
+- **Font Awesome 6** nos ícones
+- **GitHub Pages** para publicar o site
+
+## 📁 Estrutura
+
+```text
+Formula1/
+├── index.html     # Página com todas as seções
+├── styles.css     # Estilos, variáveis de cor e responsividade
+├── assets/        # Logos, carros, bandeiras, fotos e logos dos portais
+├── docs/          # Imagens deste README
+└── Readme.md
+```
+
+## 🚀 Como rodar
+
+Não precisa instalar nada. Clone o repositório e abra o `index.html` no navegador:
+
+```bash
+git clone https://github.com/jefsantana/Formula1.git
+cd Formula1
+```
+
+Se preferir um servidor local:
+
+```bash
+python3 -m http.server 8000
+# depois abra http://localhost:8000
+```
+
+## 🎨 Paleta de cores
+
+| Cor | Uso | Variável |
+|---|---|---|
+| ![#E10600](https://img.shields.io/badge/-%23E10600-E10600?style=flat-square) | Vermelho principal | `--primary` |
+| ![#0A0A0F](https://img.shields.io/badge/-%230A0A0F-0A0A0F?style=flat-square) | Fundo escuro | `--dark` |
+| ![#15151E](https://img.shields.io/badge/-%2315151E-15151E?style=flat-square) | Cinza das seções | `--secondary` |
+
+Para mudar as cores, edite as variáveis no `:root` do `styles.css`.
+
+## 🗺️ Próximos passos
+
+- [ ] Fazer o botão de menu abrir os links no celular (hoje ele ainda não tem o script)
+- [ ] Ligar os links de Calendário, Resultados, Classificação e Estatísticas
+- [ ] Fazer o campo de newsletter enviar o e-mail
+- [ ] Deixar as fotos da pasta `assets` mais leves para o site abrir mais rápido
+
+## 📸 Créditos das imagens
+
+As fotos, os carros e os logos das equipes, da Fórmula 1 e dos portais de notícias pertencem aos seus donos. O projeto foi feito para estudo e portfólio.
+
+## 👨‍💻 Autor
+
+Feito por **Jeferson Santana**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeferson-santana-machado/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jefsantana)
+
+---
+
+<div align="center">
+<sub>⚡ Feito com paixão por Fórmula 1 e tecnologia · © 2025</sub>
+</div>
