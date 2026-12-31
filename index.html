@@ -26,7 +26,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=3">
     <title>F1 Racing | Portal Oficial da Fórmula 1</title>
 </head>
 
@@ -71,42 +71,50 @@
     <main id="conteudo">
     <!-- Hero Section -->
     <section class="hero-section" id="home">
-        <div class="hero-overlay"></div>
-        <img src="./assets/img4.jpg" alt="Carro da Ferrari acelerando na pista molhada" class="hero-image" fetchpriority="high" decoding="async">
-        
-        <div class="hero-content">
-            <div class="hero-badge">Temporada 2025</div>
-            <h1 class="hero-title">Bem-vindo ao <span class="gradient-text">Fórmula 1 Racing</span></h1>
-            <p class="hero-subtitle">Seu portal completo para tudo sobre o Campeonato Mundial de Fórmula 1</p>
-            <div class="hero-buttons">
-                <a href="#equipes" class="btn btn-primary">
-                    Explorar Equipes
-                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                </a>
-                <a href="#carros" class="btn btn-secondary">
-                    Ver Carros
-                </a>
+        <div class="hero-palco">
+            <!-- A foto abre a capa; ao rolar, o script.js troca pelo carro 3D de assets/capa3d -->
+            <div class="hero-cena" data-pasta="./assets/capa3d/" data-quadros="49" data-quadros-celular="25">
+                <div class="hero-fundo"></div>
+                <div class="hero-fundo hero-fundo-desfocado"></div>
+                <canvas class="hero-carro" aria-hidden="true"></canvas>
+                <img src="./assets/img4.jpg" alt="Carro da Ferrari acelerando na pista molhada" class="hero-image" width="1920" height="1280" fetchpriority="high" decoding="async">
             </div>
+            <div class="hero-overlay"></div>
+        
+            <div class="hero-content">
+                <div class="hero-badge">Temporada 2025</div>
+                <h1 class="hero-title">Bem-vindo ao <span class="gradient-text">Fórmula 1 Racing</span></h1>
+                <p class="hero-subtitle">Seu portal completo para tudo sobre o Campeonato Mundial de Fórmula 1</p>
+                <div class="hero-buttons">
+                    <a href="#equipes" class="btn btn-primary">
+                        Explorar Equipes
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="#carros" class="btn btn-secondary">
+                        Ver Carros
+                    </a>
+                </div>
             
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <span class="stat-number">10</span>
-                    <span class="stat-label">Equipes</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">20</span>
-                    <span class="stat-label">Pilotos</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">24</span>
-                    <span class="stat-label">Corridas</span>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10</span>
+                        <span class="stat-label">Equipes</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">20</span>
+                        <span class="stat-label">Pilotos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24</span>
+                        <span class="stat-label">Corridas</span>
+                    </div>
                 </div>
             </div>
-        </div>
         
-        <div class="scroll-indicator">
-            <span>Rolar para baixo</span>
-            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            <div class="scroll-indicator">
+                <span>Rolar para baixo</span>
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </div>
         </div>
     </section>
 
@@ -746,7 +754,7 @@
         </div>
     </footer>
 
-    <script src="script.js" defer></script>
+    <script src="script.js?v=3" defer></script>
 </body>
 
 </html>

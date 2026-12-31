@@ -74,6 +74,7 @@ Foi feito com **HTML5, CSS3 e um pouco de JavaScript**, sem framework, com visua
 | 🎨 | **Cores por equipe** | Cada dupla de pilotos tem a faixa na cor da sua equipe |
 | 📰 | **Portais de notícias** | Cards que abrem o portal em uma nova aba |
 | 📱 | **Responsivo** | Grades que viram uma coluna no celular, com pontos de quebra em 1024, 768 e 480 px |
+| 🏎️ | **Capa que se desmonta** | A foto da capa vira um carro 3D e se separa em peças ao rolar para baixo; ao voltar, ela se monta de novo |
 | 🎬 | **Animações** | Entrada suave do texto inicial, cards que aparecem ao rolar a página e efeitos ao passar o mouse |
 
 ## 🛠️ Tecnologias
@@ -82,8 +83,8 @@ Foi feito com **HTML5, CSS3 e um pouco de JavaScript**, sem framework, com visua
 - **CSS3** com variáveis, Grid, Flexbox, `backdrop-filter`, animações e media queries
 - **Google Fonts**: Playfair Display nos títulos e Inter no texto
 - **Font Awesome 6** nos ícones
-- **JavaScript** puro para o menu do celular, o link ativo no menu e as animações ao rolar
-- **WebP** nas imagens dos carros, para o site abrir mais rápido
+- **JavaScript** puro para o menu do celular, o link ativo no menu, a capa (quadros em um `canvas`) e as animações ao rolar. Com "reduzir movimento" ligado no aparelho, a capa fica parada
+- **WebP** nos quadros da capa e nas imagens dos carros, para o site abrir mais rápido
 - **GitHub Pages** para publicar o site
 
 ## 📁 Estrutura
@@ -92,8 +93,9 @@ Foi feito com **HTML5, CSS3 e um pouco de JavaScript**, sem framework, com visua
 Formula1/
 ├── index.html     # Página com todas as seções
 ├── styles.css     # Estilos, variáveis de cor e responsividade
-├── script.js      # Menu do celular, link ativo e animações ao rolar
+├── script.js      # Menu do celular, link ativo, capa 3D e animações ao rolar
 ├── assets/        # Logos, carros, bandeiras, fotos e logos dos portais
+│   ├── capa3d/      # Quadros do carro 3D da capa e o fundo sem o carro
 │   └── otimizadas/  # Versões leves (WebP) das imagens dos carros
 ├── docs/          # Imagens deste README
 └── Readme.md
