@@ -223,96 +223,24 @@ body {
 /* ==========================================
    HERO SECTION
    ========================================== */
-/* A capa fica presa na tela enquanto a página rola um pouco (o ::after dá essa
-   folga), e nesse trecho o script.js desmonta o carro. */
 .hero-section {
     position: relative;
-    padding: 0;
-}
-
-.hero-section::after {
-    content: '';
-    display: block;
-    height: 150vh;
-}
-
-.hero-palco {
-    position: sticky;
-    top: 0;
     height: 100vh;
     min-height: 700px;
-    padding: var(--spacing-3xl) var(--spacing-lg);
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    background: var(--dark);
 }
 
-/* Clareia a base no fim do efeito, para emendar com a próxima seção */
-.hero-palco::after {
-    content: '';
+.hero-image {
     position: absolute;
-    inset: 0;
-    z-index: 2;
-    background: linear-gradient(180deg, transparent 55%, var(--dark-light) 100%);
-    opacity: var(--fim-capa, 0);
-    pointer-events: none;
-}
-
-.hero-cena {
-    /* Largura máxima do carro na tela. Os quadros têm 854 px; com quadros
-       maiores, basta aumentar este valor. */
-    --largura-maxima: 1280px;
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    display: grid;
-    place-content: center;
-    overflow: hidden;
-    container-type: size;
-}
-
-.hero-quadro {
-    position: relative;
-    width: min(100cqw, 160cqh, var(--largura-maxima));
-    aspect-ratio: 16 / 9;
-    transform: scale(var(--escala-inicial));
-    --escala-inicial: 1.12;
-}
-
-/* Luz do estúdio: continua o fundo dos quadros para fora deles, sem borda aparente */
-.hero-quadro::before {
-    content: '';
-    position: absolute;
-    inset: -150% -100%;
-    background: radial-gradient(ellipse 44.4% 50% at 50% 50.4%,
-        rgb(36, 41, 47) 0%, rgb(25, 31, 33) 25%, rgb(18, 23, 24) 37%,
-        rgb(14, 17, 19) 48%, rgb(12, 13, 18) 66%, transparent 100%);
-}
-
-.hero-quadro img,
-.hero-quadro canvas {
-    position: absolute;
-    inset: 0;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent),
-        linear-gradient(180deg, transparent, #000 8%, #000 94%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent),
-        linear-gradient(180deg, transparent, #000 8%, #000 94%, transparent);
-    -webkit-mask-composite: source-in;
-    mask-composite: intersect;
-}
-
-/* O canvas assume o lugar da imagem quando o primeiro quadro é desenhado */
-.hero-quadro canvas,
-.hero-quadro.desenhado img {
-    opacity: 0;
-}
-
-.hero-quadro.desenhado canvas {
-    opacity: 1;
+    object-fit: cover;
+    z-index: 1;
 }
 
 .hero-overlay {
@@ -321,9 +249,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    /* Mais escuro atrás do texto: os títulos vermelhos não se confundem com o carro */
-    background: radial-gradient(ellipse 48% 52% at 50% 50%, rgba(5, 5, 9, 0.62) 0%, rgba(5, 5, 9, 0.5) 45%, transparent 100%),
-        linear-gradient(135deg, rgba(0, 0, 0, 0.5) 0%, rgba(10, 10, 15, 0.6) 100%);
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.527) 0%, rgba(10, 10, 15, 0.623) 100%);
     z-index: 2;
 }
 
@@ -334,12 +260,6 @@ body {
     max-width: 900px;
     padding: var(--spacing-lg);
     animation: fadeInUp 1s ease;
-}
-
-/* Quem navega pelo teclado sempre vê os botões da capa, mesmo depois de rolar */
-.hero-content:has(:focus-visible) {
-    opacity: 1 !important;
-    pointer-events: auto !important;
 }
 
 @keyframes fadeInUp {
@@ -1250,24 +1170,10 @@ section {
         display: none;
     }
     
-    .hero-palco {
+    .hero-section {
         height: auto;
         min-height: 100vh;
         padding: 120px var(--spacing-md) 80px;
-    }
-
-    .hero-section::after {
-        height: 120vh;
-    }
-
-    /* O carro montado ocupa a largura da tela, e a câmera recua para caber as peças */
-    .hero-quadro {
-        --escala-inicial: 1.34;
-    }
-
-    /* No celular o texto quase não cobre o carro, então ele pode ficar mais claro */
-    .hero-overlay {
-        background: linear-gradient(180deg, rgba(5, 5, 9, 0.6) 0%, rgba(5, 5, 9, 0.5) 100%);
     }
     
     .hero-buttons {
@@ -1466,22 +1372,9 @@ input:focus-visible {
     translate: 0 0;
 }
 
-/* Sem JavaScript, ou com o celular deitado (tela baixa demais para o texto e o
-   carro), a capa é uma imagem parada, sem a folga de rolagem */
-@media (scripting: none), (max-height: 560px) {
-    .hero-section::after {
-        display: none;
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
-    }
-
-    /* Com menos movimento, o carro fica montado e a página rola direto */
-    .hero-section::after {
-        display: none;
     }
 
     *,
