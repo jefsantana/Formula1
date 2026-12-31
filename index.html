@@ -19,7 +19,8 @@
     <meta property="og:image" content="https://jefsantana.github.io/Formula1/docs/preview.webp">
     <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="preload" as="image" href="./assets/img4.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="./assets/capa/fundo.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="./assets/capa/carro.webp" type="image/webp" fetchpriority="high">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,42 +72,51 @@
     <main id="conteudo">
     <!-- Hero Section -->
     <section class="hero-section" id="home">
-        <div class="hero-overlay"></div>
-        <img src="./assets/img4.jpg" alt="Carro da Ferrari acelerando na pista molhada" class="hero-image" fetchpriority="high" decoding="async">
-        
-        <div class="hero-content">
-            <div class="hero-badge">Temporada 2025</div>
-            <h1 class="hero-title">Bem-vindo ao <span class="gradient-text">Fórmula 1 Racing</span></h1>
-            <p class="hero-subtitle">Seu portal completo para tudo sobre o Campeonato Mundial de Fórmula 1</p>
-            <div class="hero-buttons">
-                <a href="#equipes" class="btn btn-primary">
-                    Explorar Equipes
-                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                </a>
-                <a href="#carros" class="btn btn-secondary">
-                    Ver Carros
-                </a>
+        <div class="hero-palco">
+            <!-- Cena em camadas: o script.js move cada uma em uma profundidade ao rolar -->
+            <div class="hero-cena">
+                <img src="./assets/capa/fundo.webp" alt="" class="hero-camada" data-camada="fundo" width="1920" height="1280" fetchpriority="high" decoding="async">
+                <img src="./assets/capa/velocidade.webp" alt="" class="hero-camada hero-camada-extra" data-camada="velocidade" width="960" height="640" decoding="async">
+                <img src="./assets/capa/gotas.webp" alt="" class="hero-camada hero-camada-extra" data-camada="gotas-longe" width="1200" height="800" decoding="async">
+                <img src="./assets/capa/carro.webp" alt="Carro da Ferrari acelerando na pista molhada" class="hero-camada" data-camada="carro" width="1920" height="1280" fetchpriority="high" decoding="async">
+                <img src="./assets/capa/gotas.webp" alt="" class="hero-camada hero-camada-extra" data-camada="gotas-perto" width="1200" height="800" decoding="async">
             </div>
+            <div class="hero-overlay"></div>
+        
+            <div class="hero-content">
+                <div class="hero-badge">Temporada 2025</div>
+                <h1 class="hero-title">Bem-vindo ao <span class="gradient-text">Fórmula 1 Racing</span></h1>
+                <p class="hero-subtitle">Seu portal completo para tudo sobre o Campeonato Mundial de Fórmula 1</p>
+                <div class="hero-buttons">
+                    <a href="#equipes" class="btn btn-primary">
+                        Explorar Equipes
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="#carros" class="btn btn-secondary">
+                        Ver Carros
+                    </a>
+                </div>
             
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <span class="stat-number">10</span>
-                    <span class="stat-label">Equipes</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">20</span>
-                    <span class="stat-label">Pilotos</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">24</span>
-                    <span class="stat-label">Corridas</span>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10</span>
+                        <span class="stat-label">Equipes</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">20</span>
+                        <span class="stat-label">Pilotos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24</span>
+                        <span class="stat-label">Corridas</span>
+                    </div>
                 </div>
             </div>
-        </div>
         
-        <div class="scroll-indicator">
-            <span>Rolar para baixo</span>
-            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            <div class="scroll-indicator">
+                <span>Rolar para baixo</span>
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </div>
         </div>
     </section>
 
