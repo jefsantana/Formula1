@@ -223,24 +223,71 @@ body {
 /* ==========================================
    HERO SECTION
    ========================================== */
+/* A capa fica presa na tela enquanto a página rola um pouco (o ::after dá essa
+   folga), e nesse trecho o script.js move as camadas em 3D. */
 .hero-section {
     position: relative;
+    padding: 0;
+}
+
+.hero-section::after {
+    content: '';
+    display: block;
+    height: 100vh;
+}
+
+.hero-palco {
+    position: sticky;
+    top: 0;
     height: 100vh;
     min-height: 700px;
+    padding: var(--spacing-3xl) var(--spacing-lg);
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
+    background: var(--dark);
 }
 
-.hero-image {
+/* Escurece a base no fim do efeito, para emendar com a próxima seção */
+.hero-palco::after {
+    content: '';
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(180deg, transparent 55%, var(--dark-light) 100%);
+    opacity: var(--fim-capa, 0);
+    pointer-events: none;
+}
+
+.hero-cena {
+    position: absolute;
+    inset: 0;
     z-index: 1;
+    display: grid;
+    place-content: center;
+    overflow: hidden;
+    perspective-origin: 50% 66%;
+    container-type: size;
+}
+
+/* Todas as camadas têm a mesma proporção (3:2) e cobrem a tela, alinhadas */
+.hero-camada {
+    grid-area: 1 / 1;
+    width: max(100cqw, 150cqh);
+    max-width: none;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    transform-origin: 50% 66%;
+    backface-visibility: hidden;
+}
+
+.hero-camada-extra {
+    opacity: 0;
+}
+
+.js-capa-3d .hero-camada {
+    will-change: transform, opacity;
 }
 
 .hero-overlay {
@@ -260,6 +307,12 @@ body {
     max-width: 900px;
     padding: var(--spacing-lg);
     animation: fadeInUp 1s ease;
+}
+
+/* Quem navega pelo teclado sempre vê os botões da capa, mesmo depois de rolar */
+.hero-content:has(:focus-visible) {
+    opacity: 1 !important;
+    pointer-events: auto !important;
 }
 
 @keyframes fadeInUp {
@@ -1170,10 +1223,14 @@ section {
         display: none;
     }
     
-    .hero-section {
+    .hero-palco {
         height: auto;
         min-height: 100vh;
         padding: 120px var(--spacing-md) 80px;
+    }
+
+    .hero-section::after {
+        height: 80vh;
     }
     
     .hero-buttons {
@@ -1372,9 +1429,22 @@ input:focus-visible {
     translate: 0 0;
 }
 
+/* Sem JavaScript, ou com o celular deitado (tela baixa demais para mostrar o carro
+   inteiro), a capa é uma foto normal, sem a folga de rolagem */
+@media (scripting: none), (max-height: 560px) {
+    .hero-section::after {
+        display: none;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
+    }
+
+    /* Com menos movimento, a capa fica parada e a página rola direto */
+    .hero-section::after {
+        display: none;
     }
 
     *,
